@@ -39,8 +39,8 @@
 | 1 | `ai-infrastructure` | ✅ |
 | 2 | `rag-system` | ✅ |
 | 2.5 | `embedding-benchmark` | ✅ |
-| 3 | `sql-gateway` | ⏳ |
-| 3.5 | `multicam-ai-editor` | ⏳ |
+| 3 | `sql-gateway` | ✅ |
+| 3.5 | `multicam-ai-editor` | 🟡 30% (v0.3: sync + diarization + CLI) |
 | 3.6 | `face-search-rtsp` | ⏳ |
 | 4 | `llm-benchmark` | ⏳ |
 | 4.5 | `rag-pipeline-benchmark` | ⏳ |
